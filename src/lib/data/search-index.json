@@ -25824,11 +25824,15 @@
       "tb-500"
     ],
     "services": [
-      "peptide therapy"
+      "Hormone optimization for men and women",
+      "medical weight management",
+      "peptide therapy",
+      "sexual wellness",
+      "longevity medicine"
     ],
     "treatmentGoals": [],
-    "verificationTier": "listed",
-    "insurance": "varies",
+    "verificationTier": "claimed",
+    "insurance": "not-accepted",
     "telehealthAvailable": true,
     "specialties": [
       "functional-medicine",

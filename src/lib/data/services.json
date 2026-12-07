@@ -279,6 +279,42 @@
     "indexed": false
   },
   {
+    "slug": "hormone-optimization-for-men-and-women",
+    "name": "Hormone Optimization For Men And Women",
+    "type": "therapy",
+    "providerCount": 1,
+    "cityCount": 1,
+    "description": "Find providers offering hormone optimization for men and women near you.",
+    "indexed": false
+  },
+  {
+    "slug": "longevity-medicine",
+    "name": "Longevity Medicine",
+    "type": "therapy",
+    "providerCount": 1,
+    "cityCount": 1,
+    "description": "Find providers offering longevity medicine near you.",
+    "indexed": false
+  },
+  {
+    "slug": "medical-weight-management",
+    "name": "Medical Weight Management",
+    "type": "therapy",
+    "providerCount": 1,
+    "cityCount": 1,
+    "description": "Find providers offering medical weight management near you.",
+    "indexed": false
+  },
+  {
+    "slug": "sexual-wellness",
+    "name": "Sexual Wellness",
+    "type": "therapy",
+    "providerCount": 1,
+    "cityCount": 1,
+    "description": "Find providers offering sexual wellness near you.",
+    "indexed": false
+  },
+  {
     "slug": "hormone-therapy",
     "name": "Hormone Therapy",
     "type": "therapy",

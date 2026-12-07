@@ -49476,10 +49476,14 @@
     "website": "https://www.reneeallenmd.com/",
     "email": "",
     "description": "Eterna Vitality & Wellness is a wellness center in Atlanta, GA offering peptide therapy and related services.",
-    "bookingUrl": "",
+    "bookingUrl": "https://www.reneeallenmd.com",
     "googleMapsUrl": "",
     "services": [
-      "peptide therapy"
+      "Hormone optimization for men and women",
+      "medical weight management",
+      "peptide therapy",
+      "sexual wellness",
+      "longevity medicine"
     ],
     "peptides": [
       "bpc-157",
@@ -49488,24 +49492,19 @@
       "nad-plus",
       "tb-500"
     ],
-    "insurance": "varies",
-    "hours": null,
+    "insurance": "not-accepted",
     "featured": false,
-    "verified": false,
+    "verified": true,
     "pricing": {
       "acceptsHSA": true,
       "acceptsFSA": true
     },
-    "verificationTier": "listed",
+    "verificationTier": "claimed",
     "treatmentGoals": [],
     "telehealth": {
       "available": true,
-      "statesServed": [
-        "GA"
-      ],
-      "visitTypes": [
-        "video"
-      ]
+      "visitTypes": [],
+      "statesServed": []
     },
     "specialties": [
       "functional-medicine",
@@ -49527,8 +49526,14 @@
     },
     "siteCheckedAt": "2026-11-22",
     "siteAlive": true,
-    "lastVerified": "2026-11-22",
-    "indexed": false
+    "lastVerified": "2026-12-07",
+    "claimedAt": "2026-12-07",
+    "claimMethod": "email-domain",
+    "practiceDescription": "Eterna Vitality & Wellness is a fully virtual integrative and regenerative hormone practice for men and women, led by Dr. Renée Allen, an integrative regenerative hormone specialist who is board certified in obstetrics and gynecology and holds the WorldLink Medical BHRT certification. Care is delivered by telehealth to patients in 12 states: Colorado, Connecticut, Florida, Georgia, Illinois, Maryland, Minnesota, Ohio, Pennsylvania, Texas, Washington and Wisconsin. Services include bioidentical hormone optimization for perimenopause, menopause and andropause, medical weight management, peptide therapy, sexual wellness, PCOS and fertility support, and longevity medicine. The practice is cash pay; superbills are available.",
+    "hoursText": [
+      "By appointment: Tue 1-3, Wed 10-12 and 5-7, Thu 5-8 (Eastern)"
+    ],
+    "indexed": true
   },
   {
     "slug": "fit9-wellness-atlanta-ga",
