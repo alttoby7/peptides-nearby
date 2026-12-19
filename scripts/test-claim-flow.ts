@@ -95,6 +95,14 @@ async function main() {
   assert.doesNotMatch(gHtml, /You're verified/);
   assert.equal(sent.length, 2, "GET must not send the VERIFIED email");
 
+  // A failed VERIFIED notification must not show the claimant a successful verification.
+  failSends = true;
+  const failedVerification = await confirm(token);
+  assert.equal(failedVerification.status, 502);
+  assert.doesNotMatch(await failedVerification.text(), /You're verified/);
+  assert.equal(sent.length, 2, "failed verified notification must not be recorded as sent");
+  failSends = false;
+
   // POST with the token → VERIFIED email to owner
   const v = await confirm(token);
   assert.equal(v.status, 200);
