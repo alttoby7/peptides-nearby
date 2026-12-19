@@ -60,13 +60,20 @@ export const onRequestPost: PagesFunction<ClaimEnv> = async ({ request, env }) =
   if (!ok) return invalidLink();
   const { t, provider } = ok;
 
-  await sendEmail(env, {
+  const notified = await sendEmail(env, {
     to: claimNotifyTo(env),
     replyTo: t.e,
     subject: `[Peptides Nearby] Claim VERIFIED: ${provider.name} (${t.c})`,
     html: `<p>Claim <strong>${escapeHtml(t.c)}</strong> for <a href="${SITE}/providers/${escapeHtml(t.s)}">${escapeHtml(provider.name)}</a> was confirmed from ${escapeHtml(t.e)} (domain ${escapeHtml(provider.domain)}) at ${new Date().toISOString()}.</p><p>Apply the payload from the "Claim pending" email with the same id: <code>npx tsx scripts/apply-claim.ts claim-${escapeHtml(t.c)}.json --method email-domain</code></p>`,
     text: `Claim ${t.c} for ${provider.name} (${SITE}/providers/${t.s}) confirmed from ${t.e} (domain ${provider.domain}) at ${new Date().toISOString()}.\nApply: npx tsx scripts/apply-claim.ts claim-${t.c}.json --method email-domain`,
   });
+  if (!notified) {
+    return page(
+      "We couldn't complete verification",
+      "<p>We couldn't notify our editorial review queue. Please try again shortly. Nothing on the listing has changed.</p>",
+      502,
+    );
+  }
 
   return page(
     "You're verified",
