@@ -12,7 +12,21 @@
       "longevity medicine"
     ],
     "telehealth": {
-      "available": true
+      "available": true,
+      "statesServed": [
+        "CO",
+        "CT",
+        "FL",
+        "GA",
+        "IL",
+        "MD",
+        "MN",
+        "OH",
+        "PA",
+        "TX",
+        "WA",
+        "WI"
+      ]
     },
     "hoursText": "By appointment: Tue 1-3, Wed 10-12 and 5-7, Thu 5-8 (Eastern)",
     "bookingUrl": "https://www.reneeallenmd.com",

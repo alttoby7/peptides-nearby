@@ -49504,7 +49504,20 @@
     "telehealth": {
       "available": true,
       "visitTypes": [],
-      "statesServed": []
+      "statesServed": [
+        "CO",
+        "CT",
+        "FL",
+        "GA",
+        "IL",
+        "MD",
+        "MN",
+        "OH",
+        "PA",
+        "TX",
+        "WA",
+        "WI"
+      ]
     },
     "specialties": [
       "functional-medicine",

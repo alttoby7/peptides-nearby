@@ -86,6 +86,7 @@
       "millennium-specialty-pharmacy-winter-park-fl",
       "winter-park-regenerative-medicine-winter-park-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
       "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
@@ -135,7 +136,7 @@
       "regencen-dr-gustav-lo-md-winter-park-fl",
       "formulate-rx-compounding-pharmacy-winter-springs-fl"
     ],
-    "providerCount": 130,
+    "providerCount": 131,
     "indexed": true,
     "visitTypes": [
       "async",
@@ -261,6 +262,7 @@
       "hrt-doctors-group-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
       "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
@@ -325,7 +327,7 @@
       "male-medical-group-san-antonio-tx",
       "loma-health-and-wellness-tomball-tx"
     ],
-    "providerCount": 70,
+    "providerCount": 71,
     "indexed": true,
     "visitTypes": [
       "phone",
@@ -403,6 +405,7 @@
       "hrt-doctors-group-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "charm-city-natural-health-baltimore-md",
       "green-relief-health-baltimore-md",
@@ -437,7 +440,7 @@
       "the-clinic-silver-spring-md",
       "promd-health-timonium-timonium-md"
     ],
-    "providerCount": 40,
+    "providerCount": 41,
     "indexed": true,
     "visitTypes": [
       "phone",
@@ -507,6 +510,7 @@
       "hrt-doctors-group-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
       "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
@@ -537,7 +541,7 @@
       "the-confidence-lab-powell-oh",
       "bonza-health-upper-arlington-oh"
     ],
-    "providerCount": 36,
+    "providerCount": 37,
     "indexed": true,
     "visitTypes": [
       "phone",
@@ -609,6 +613,7 @@
       "atl-live-well-atlanta-ga",
       "balanced-aesthetics-wellness-atlanta-ga",
       "balanced-bodies-wellness-atlanta-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "fit9-wellness-atlanta-ga",
       "regenmd-wellness-atlanta-ga",
       "balanced-bodies-wellness-clinic-decatur-decatur-ga",
@@ -627,7 +632,6 @@
       "prestons-compounding-pharmacy-falls-church-va",
       "klinic-seattle-wa",
       "bodylogicmd-of-atlanta-atlanta-ga",
-      "eterna-vitality-and-wellness-atlanta-ga",
       "gameday-mens-health-atlanta-ga-buckhead-atlanta-ga",
       "regenerative-sports-medicine-of-atlanta-atlanta-ga",
       "gameday-mens-health-smyrna-trt-peptide-ed-and-wellness-clinic-smyrna-ga",
@@ -653,6 +657,7 @@
       "thrive-pharmacy-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "true-phoenix-functional-health-parkville-md",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
@@ -680,7 +685,7 @@
       "embodied-wellness-seattle-wa",
       "flow-wellness-seattle-seattle-wa"
     ],
-    "providerCount": 34,
+    "providerCount": 35,
     "indexed": true,
     "visitTypes": [
       "phone",
@@ -725,6 +730,52 @@
       "hormonally-balanced-burlington-ma",
       "viva-wellness-center-stoneham-ma",
       "gameday-men-s-health-watertown-trt-peptides-clinic-watertown-ma"
+    ],
+    "providerCount": 33,
+    "indexed": true,
+    "visitTypes": [
+      "phone",
+      "video"
+    ]
+  },
+  {
+    "stateCode": "PA",
+    "stateName": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "providerSlugs": [
+      "core-medical-group-boca-raton-fl",
+      "biocure-health-fort-lauderdale-fl",
+      "trident-anti-aging-fort-lauderdale-fl",
+      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
+      "hrt-doctors-group-jacksonville-fl",
+      "thrive-pharmacy-jacksonville-fl",
+      "titan-medical-center-tampa-fl",
+      "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
+      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
+      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
+      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
+      "summit-rejuvenation-sappington-mo",
+      "nubalance-health-dublin-oh",
+      "the-balanced-woman-ardmore-pa",
+      "steel-city-medical-center-expert-hrt-and-trt-clinic-in-pittsburgh-canonsburg-pa",
+      "the-hormone-center-carnegie-pa",
+      "dr-hormone-md-king-of-prussia-pa",
+      "steel-city-medical-center-murrysville-hrt-and-trt-clinic-murrysville-pa",
+      "nucell-regenerative-health-narberth-pa",
+      "philadelphia-center-for-anti-aging-philadelphia-pa",
+      "azani-medical-spa-pittsburgh-pa",
+      "regenexx-pittsburgh-pittsburgh-pa",
+      "sanctuary-wellness-medical-marijuana-card-doctors-pittsburgh-pa",
+      "aspire-rejuvenation-clinic-pittsburgh-wexford-pa",
+      "steel-city-medical-center-zelienople-pa",
+      "regenerative-and-sports-medicine-the-woodlands-tx",
+      "klinic-seattle-wa",
+      "youngermemd-conshohocken-pa",
+      "vitality-testosterone-replacement-therapy-philadelphia-pa",
+      "regenesis-hrt-pittsburgh-pa",
+      "summon-health-direct-care-endocrinology-medical-weight-loss-peri-menopause-and-menopause-healthspan-pittsburgh-pittsburgh-pa",
+      "gameday-men-s-health-wexford-trt-and-ed-clinic-wexford-pa"
     ],
     "providerCount": 33,
     "indexed": true,
@@ -779,51 +830,6 @@
     ]
   },
   {
-    "stateCode": "PA",
-    "stateName": "Pennsylvania",
-    "stateSlug": "pennsylvania",
-    "providerSlugs": [
-      "core-medical-group-boca-raton-fl",
-      "biocure-health-fort-lauderdale-fl",
-      "trident-anti-aging-fort-lauderdale-fl",
-      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
-      "hrt-doctors-group-jacksonville-fl",
-      "thrive-pharmacy-jacksonville-fl",
-      "titan-medical-center-tampa-fl",
-      "balanced-aesthetics-wellness-atlanta-ga",
-      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
-      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
-      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
-      "summit-rejuvenation-sappington-mo",
-      "nubalance-health-dublin-oh",
-      "the-balanced-woman-ardmore-pa",
-      "steel-city-medical-center-expert-hrt-and-trt-clinic-in-pittsburgh-canonsburg-pa",
-      "the-hormone-center-carnegie-pa",
-      "dr-hormone-md-king-of-prussia-pa",
-      "steel-city-medical-center-murrysville-hrt-and-trt-clinic-murrysville-pa",
-      "nucell-regenerative-health-narberth-pa",
-      "philadelphia-center-for-anti-aging-philadelphia-pa",
-      "azani-medical-spa-pittsburgh-pa",
-      "regenexx-pittsburgh-pittsburgh-pa",
-      "sanctuary-wellness-medical-marijuana-card-doctors-pittsburgh-pa",
-      "aspire-rejuvenation-clinic-pittsburgh-wexford-pa",
-      "steel-city-medical-center-zelienople-pa",
-      "regenerative-and-sports-medicine-the-woodlands-tx",
-      "klinic-seattle-wa",
-      "youngermemd-conshohocken-pa",
-      "vitality-testosterone-replacement-therapy-philadelphia-pa",
-      "regenesis-hrt-pittsburgh-pa",
-      "summon-health-direct-care-endocrinology-medical-weight-loss-peri-menopause-and-menopause-healthspan-pittsburgh-pittsburgh-pa",
-      "gameday-men-s-health-wexford-trt-and-ed-clinic-wexford-pa"
-    ],
-    "providerCount": 32,
-    "indexed": true,
-    "visitTypes": [
-      "phone",
-      "video"
-    ]
-  },
-  {
     "stateCode": "IL",
     "stateName": "Illinois",
     "stateSlug": "illinois",
@@ -836,6 +842,7 @@
       "thrive-pharmacy-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "balanced-flow-wellness-chicago-il",
       "better-med-spa-and-wellness-chicago-il",
       "chicago-arthritis-and-regenerative-medicine-chicago-il",
@@ -858,7 +865,7 @@
       "comprehensive-center-for-womens-medicine-chicago-il",
       "fashioned-health-hormone-optimization-and-concierge-medicine-elmhurst-il"
     ],
-    "providerCount": 29,
+    "providerCount": 30,
     "indexed": true,
     "visitTypes": [
       "phone",
@@ -962,6 +969,7 @@
       "thrive-pharmacy-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
       "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
@@ -983,7 +991,7 @@
       "wellness-minneapolis-minneapolis-mn",
       "quality-1st-regenerative-health-solutions-richfield-mn"
     ],
-    "providerCount": 28,
+    "providerCount": 29,
     "indexed": false,
     "visitTypes": [
       "phone",
@@ -1384,6 +1392,37 @@
     ]
   },
   {
+    "stateCode": "CO",
+    "stateName": "Colorado",
+    "stateSlug": "colorado",
+    "providerSlugs": [
+      "core-medical-group-boca-raton-fl",
+      "biocure-health-fort-lauderdale-fl",
+      "trident-anti-aging-fort-lauderdale-fl",
+      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
+      "hrt-doctors-group-jacksonville-fl",
+      "thrive-pharmacy-jacksonville-fl",
+      "titan-medical-center-tampa-fl",
+      "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
+      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
+      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
+      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
+      "summit-rejuvenation-sappington-mo",
+      "nubalance-health-dublin-oh",
+      "regenerative-and-sports-medicine-the-woodlands-tx",
+      "prestons-pharmacy-arlington-va-1",
+      "prestons-compounding-pharmacy-falls-church-va",
+      "klinic-seattle-wa"
+    ],
+    "providerCount": 18,
+    "indexed": false,
+    "visitTypes": [
+      "phone",
+      "video"
+    ]
+  },
+  {
     "stateCode": "IA",
     "stateName": "Iowa",
     "stateSlug": "iowa",
@@ -1415,18 +1454,18 @@
     ]
   },
   {
-    "stateCode": "CO",
-    "stateName": "Colorado",
-    "stateSlug": "colorado",
+    "stateCode": "CT",
+    "stateName": "Connecticut",
+    "stateSlug": "connecticut",
     "providerSlugs": [
       "core-medical-group-boca-raton-fl",
       "biocure-health-fort-lauderdale-fl",
       "trident-anti-aging-fort-lauderdale-fl",
       "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
       "hrt-doctors-group-jacksonville-fl",
-      "thrive-pharmacy-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",
       "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
       "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
@@ -1468,35 +1507,6 @@
       "klinic-seattle-wa"
     ],
     "providerCount": 17,
-    "indexed": false,
-    "visitTypes": [
-      "phone",
-      "video"
-    ]
-  },
-  {
-    "stateCode": "CT",
-    "stateName": "Connecticut",
-    "stateSlug": "connecticut",
-    "providerSlugs": [
-      "core-medical-group-boca-raton-fl",
-      "biocure-health-fort-lauderdale-fl",
-      "trident-anti-aging-fort-lauderdale-fl",
-      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
-      "hrt-doctors-group-jacksonville-fl",
-      "titan-medical-center-tampa-fl",
-      "balanced-aesthetics-wellness-atlanta-ga",
-      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
-      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
-      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
-      "summit-rejuvenation-sappington-mo",
-      "nubalance-health-dublin-oh",
-      "regenerative-and-sports-medicine-the-woodlands-tx",
-      "prestons-pharmacy-arlington-va-1",
-      "prestons-compounding-pharmacy-falls-church-va",
-      "klinic-seattle-wa"
-    ],
-    "providerCount": 16,
     "indexed": false,
     "visitTypes": [
       "phone",
@@ -1553,6 +1563,35 @@
       "regenerative-and-sports-medicine-the-woodlands-tx",
       "klinic-seattle-wa",
       "nextgen-medical-llc-lake-wylie-sc"
+    ],
+    "providerCount": 16,
+    "indexed": false,
+    "visitTypes": [
+      "phone",
+      "video"
+    ]
+  },
+  {
+    "stateCode": "WI",
+    "stateName": "Wisconsin",
+    "stateSlug": "wisconsin",
+    "providerSlugs": [
+      "core-medical-group-boca-raton-fl",
+      "biocure-health-fort-lauderdale-fl",
+      "trident-anti-aging-fort-lauderdale-fl",
+      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
+      "hrt-doctors-group-jacksonville-fl",
+      "thrive-pharmacy-jacksonville-fl",
+      "titan-medical-center-tampa-fl",
+      "balanced-aesthetics-wellness-atlanta-ga",
+      "eterna-vitality-and-wellness-atlanta-ga",
+      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
+      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
+      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
+      "summit-rejuvenation-sappington-mo",
+      "nubalance-health-dublin-oh",
+      "regenerative-and-sports-medicine-the-woodlands-tx",
+      "klinic-seattle-wa"
     ],
     "providerCount": 16,
     "indexed": false,
@@ -1712,34 +1751,6 @@
       "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
       "hrt-doctors-group-jacksonville-fl",
       "allmedrx-specialty-pharmacy-palm-beach-gardens-fl",
-      "titan-medical-center-tampa-fl",
-      "balanced-aesthetics-wellness-atlanta-ga",
-      "hormone-treatment-centers-overland-park-ks-overland-park-ks",
-      "lifexmd-bioidentical-hormone-optimization-bloomfield-township-mi",
-      "medivera-compounding-pharmacy-formerly-known-as-university-compounding-pharmacy-troy-mi",
-      "summit-rejuvenation-sappington-mo",
-      "nubalance-health-dublin-oh",
-      "regenerative-and-sports-medicine-the-woodlands-tx",
-      "klinic-seattle-wa"
-    ],
-    "providerCount": 15,
-    "indexed": false,
-    "visitTypes": [
-      "phone",
-      "video"
-    ]
-  },
-  {
-    "stateCode": "WI",
-    "stateName": "Wisconsin",
-    "stateSlug": "wisconsin",
-    "providerSlugs": [
-      "core-medical-group-boca-raton-fl",
-      "biocure-health-fort-lauderdale-fl",
-      "trident-anti-aging-fort-lauderdale-fl",
-      "hormone-health-and-weight-loss-jacksonville-jacksonville-fl",
-      "hrt-doctors-group-jacksonville-fl",
-      "thrive-pharmacy-jacksonville-fl",
       "titan-medical-center-tampa-fl",
       "balanced-aesthetics-wellness-atlanta-ga",
       "hormone-treatment-centers-overland-park-ks-overland-park-ks",

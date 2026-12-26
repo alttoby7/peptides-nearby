@@ -39929,7 +39929,18 @@
     "telehealth": {
       "available": true,
       "statesServed": [
-        "GA"
+        "CO",
+        "CT",
+        "FL",
+        "GA",
+        "IL",
+        "MD",
+        "MN",
+        "OH",
+        "PA",
+        "TX",
+        "WA",
+        "WI"
       ],
       "visitTypes": [
         "video"
